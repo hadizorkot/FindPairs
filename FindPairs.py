@@ -3,12 +3,12 @@ def find_pairs(arr, target):
     
     seen_numbers = set()
     
-    for num in arr:
-        pair_with = target - num
+    for i in arr:
+        pair_with = target - i
         if pair_with in seen_numbers:
-            pairs.append([min(num, pair_with), max(num, pair_with)])
+            pairs.append([min(i, pair_with), max(i, pair_with)])
             
-        seen_numbers.add(num)
+        seen_numbers.add(i)
         
     pairs.sort()
     
